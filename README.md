@@ -1,7 +1,6 @@
 Hi, Im @svensorgenfrey
-- 👀 I’m interested in Python, machine learning, data visualization - this kind of stuff
-- 🌱 I’m currently learning Pandas and MathLib basics on Udemy for mining data on Exasol 
-- 💞️ In the future I’ll lbe ooking to collaborate on using AWS or Google Cloud ressources etc.
+- 👀 I’m interested in Python, machine learning, data visualization - this kind of stuff.
+- Since AI can code pretty well I build my own tools so they fit my needs. The focus is on data privacy and usability. Feel free to use them at your own risk.
 - 📫 How to reach me ... Not sure - will figure that out later.
 
 <!---
